@@ -1,0 +1,39 @@
+20dd953 HEAD@{0}: commit: GIT_9- historia po resecie
+f7d351c HEAD@{1}: reset: moving to HEAD~1
+5a2b89c HEAD@{2}: commit: GIT_9: historia przed resetem
+f7d351c HEAD@{3}: checkout: moving from main to main
+f7d351c HEAD@{4}: commit: GIT_8= zakonczono cherry-pick
+07fd76a HEAD@{5}: checkout: moving from test to main
+8cdee4c HEAD@{6}: checkout: moving from main to test
+07fd76a HEAD@{7}: commit: GIT_8 - save historie rebase
+4a60b08 HEAD@{8}: rebase (finish): returning to refs/heads/main
+4a60b08 HEAD@{9}: rebase (start): checkout HEAD~2
+4a60b08 HEAD@{10}: rebase (finish): returning to refs/heads/main
+4a60b08 HEAD@{11}: rebase (squash): GIT_8 -stan repo
+bd02fad HEAD@{12}: rebase (start): checkout HEAD~2
+17cc116 HEAD@{13}: commit: GIT_8- uzupełnienie
+bd02fad HEAD@{14}: commit: GIT_8 -stan repo
+f72f26f HEAD@{15}: commit: GIT_8 - przywrocono zmiany ze stash
+795faa9 HEAD@{16}: reset: moving to HEAD
+795faa9 HEAD@{17}: merge test: Merge made by the 'ort' strategy.
+2a1d860 HEAD@{18}: checkout: moving from test to main
+8cdee4c HEAD@{19}: commit: GIT_8 -roznice
+1392482 HEAD@{20}: commit: GIT_8- historia test
+64c9b02 HEAD@{21}: checkout: moving from main to test
+2a1d860 HEAD@{22}: commit: GIT_8- zapisano stash
+b242ce2 HEAD@{23}: reset: moving to HEAD
+b242ce2 HEAD@{24}: checkout: moving from main to main
+b242ce2 HEAD@{25}: commit: Zapisano historię GIT_7
+bb95d09 HEAD@{26}: commit (merge): Rozwiazano konflikt
+3905637 HEAD@{27}: checkout: moving from test to main
+64c9b02 HEAD@{28}: commit: Zmiana README na test
+11d304c HEAD@{29}: checkout: moving from main to test
+3905637 HEAD@{30}: commit: Zamiana README.md na main
+9292f0f HEAD@{31}: checkout: moving from test to main
+11d304c HEAD@{32}: commit: Dodano info test
+9292f0f HEAD@{33}: checkout: moving from main to test
+9292f0f HEAD@{34}: commit: Dodanie historii GIT_6
+36b765f HEAD@{35}: commit: Dodano diff
+9238c64 HEAD@{36}: commit: Dodano README
+26179d3 HEAD@{37}: commit: Zakończono GIT_4
+cfc255f HEAD@{38}: commit (initial): Dodano wyniki statis
