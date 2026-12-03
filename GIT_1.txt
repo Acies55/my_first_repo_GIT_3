@@ -1,0 +1,1 @@
+System GIT może być wykorzystany do zarządzania skryptami, które mogą zostać wykorzystane do analiz sekwencji DNA bądź RNA. Dzięki GIT możliwae są  modyfikacje kodów i skryptów bez utraty poprzednich wersji,  dzięki czemu istnieje możliwość śledzenia zmian i porównywania efektywności poszczególnych skryptów, co znacząco ułatwia analizy wielounukleotydowych sekwencji.
