@@ -1,0 +1,9 @@
+* 8cdee4c GIT_8 -roznice
+* 1392482 GIT_8- historia test
+* 64c9b02 Zmiana README na test
+* 11d304c Dodano info  test
+* 9292f0f Dodanie historii GIT_6
+* 36b765f Dodano diff
+* 9238c64 Dodano README
+* 26179d3 Zakończono GIT_4
+* cfc255f Dodano wyniki statis
