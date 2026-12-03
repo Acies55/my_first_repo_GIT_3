@@ -1,0 +1,3 @@
+Polecenie git diff pokazało dokonanie 2 zmian.
+1. Dodadno do repozytorium plik "drugi_plik.txt"
+2. Dodano do pliku "nowy_plik.txt" tekst "hello world"
