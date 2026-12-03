@@ -1,3 +1,4 @@
+
 Nazwa przedmiotu: System kontroli wersji
 
 
@@ -13,4 +14,7 @@ Imię i nazwisko: Gabriela Łyszkowska
 Numer słuchacza: 5567
 
 „Praca z gałęziami i rozwiązywanie konfliktów.” 
+
+„Tym wpisem chcemy spowodować konflikt.”
+
 
