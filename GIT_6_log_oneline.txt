@@ -1,0 +1,4 @@
+36b765f Dodano diff
+9238c64 Dodano README
+26179d3 Zakończono GIT_4
+cfc255f Dodano wyniki statis

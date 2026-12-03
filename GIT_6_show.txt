@@ -1,0 +1,9 @@
+commit 9238c64335f5abe0854d1c020dcec2eb0cdf5a33
+Author: Gabriela Łyszkowska <pd5567@pjwstk.edu.pl>
+Date:   Thu Dec 3 23:09:10 2026 +0100
+
+    Dodano README
+
+diff --git a/README.md b/README.md
+new file mode 100644
+index 0000000..e69de29
