@@ -1,0 +1,111 @@
+commit f7d351ccd332056c4fad14cf2fce363059eb8c29
+Author: Gabriela Łyszkowska <pd5567@pjwstk.edu.pl>
+Date:   Thu Dec 3 23:54:04 2026 +0100
+
+    GIT_8= zakonczono cherry-pick
+
+commit 07fd76a61f29581731d31e1c7a3fb6d7eacfc664
+Author: Gabriela Łyszkowska <pd5567@pjwstk.edu.pl>
+Date:   Thu Dec 3 23:51:07 2026 +0100
+
+    GIT_8 - save historie rebase
+
+commit 4a60b08dee46920a28aef0f7bd89f9f3b0683124
+Author: Gabriela Łyszkowska <pd5567@pjwstk.edu.pl>
+Date:   Thu Dec 3 23:41:32 2026 +0100
+
+    GIT_8 -stan repo
+    
+    GIT_8- uzupełnienie
+
+commit f72f26ff5065183f54312b457f2e6e51410952c5
+Author: Gabriela Łyszkowska <pd5567@pjwstk.edu.pl>
+Date:   Thu Dec 3 23:41:02 2026 +0100
+
+    GIT_8 - przywrocono zmiany ze stash
+
+commit 795faa9145615e618d220b3e2dbf4defe07e7d1b
+Merge: 2a1d860 8cdee4c
+Author: Gabriela Łyszkowska <pd5567@pjwstk.edu.pl>
+Date:   Thu Dec 3 23:40:16 2026 +0100
+
+    Merge branch 'test'
+
+commit 8cdee4c62ef2d75a79004b05bc07c9def691a1b8
+Author: Gabriela Łyszkowska <pd5567@pjwstk.edu.pl>
+Date:   Thu Dec 3 23:40:07 2026 +0100
+
+    GIT_8 -roznice
+
+commit 1392482801febccc341680d98cbed7b27be7f08c
+Author: Gabriela Łyszkowska <pd5567@pjwstk.edu.pl>
+Date:   Thu Dec 3 23:39:33 2026 +0100
+
+    GIT_8- historia test
+
+commit 2a1d86011cee4e14dc5e252f861c6ebc280c581c
+Author: Gabriela Łyszkowska <pd5567@pjwstk.edu.pl>
+Date:   Thu Dec 3 23:39:06 2026 +0100
+
+    GIT_8- zapisano stash
+
+commit b242ce251b45514566042f1898e5f1bc87a51f7c
+Author: Gabriela Łyszkowska <pd5567@pjwstk.edu.pl>
+Date:   Thu Dec 3 23:37:27 2026 +0100
+
+    Zapisano historię GIT_7
+
+commit bb95d09881a4417fce50aeb37f08c74a8ee4f4ff
+Merge: 3905637 64c9b02
+Author: Gabriela Łyszkowska <pd5567@pjwstk.edu.pl>
+Date:   Thu Dec 3 23:36:55 2026 +0100
+
+    Rozwiazano konflikt
+
+commit 64c9b025dccb2a5604d8eda97f4b7ba6608ee69f
+Author: Gabriela Łyszkowska <pd5567@pjwstk.edu.pl>
+Date:   Thu Dec 3 23:35:27 2026 +0100
+
+    Zmiana README na test
+
+commit 39056370d40a7d616fe081d7d2d6a9a8a3d72709
+Author: Gabriela Łyszkowska <pd5567@pjwstk.edu.pl>
+Date:   Thu Dec 3 23:31:47 2026 +0100
+
+    Zamiana README.md na main
+
+commit 11d304cd5bec3e3e7850f51859e9373528d0d5ea
+Author: Gabriela Łyszkowska <pd5567@pjwstk.edu.pl>
+Date:   Thu Dec 3 23:30:05 2026 +0100
+
+    Dodano info  test
+
+commit 9292f0f3f15f0c168adcbdd0478330bc43282709
+Author: Gabriela Łyszkowska <pd5567@pjwstk.edu.pl>
+Date:   Thu Dec 3 23:28:48 2026 +0100
+
+    Dodanie historii GIT_6
+
+commit 36b765ffe1a17e3ce5728bf03f510003bfe85e86
+Author: Gabriela Łyszkowska <pd5567@pjwstk.edu.pl>
+Date:   Thu Dec 3 23:23:59 2026 +0100
+
+    Dodano diff
+
+commit 9238c64335f5abe0854d1c020dcec2eb0cdf5a33
+Author: Gabriela Łyszkowska <pd5567@pjwstk.edu.pl>
+Date:   Thu Dec 3 23:09:10 2026 +0100
+
+    Dodano README
+
+commit 26179d39e2db8eed5b9f6aeec00492e942a3db7a
+Author: Gabriela Łyszkowska <pd5567@pjwstk.edu.pl>
+Date:   Thu Dec 3 23:03:16 2026 +0100
+
+    Zakończono GIT_4
+
+commit cfc255f424aa6d0f84b98044e37fd2b91292821c
+Author: Gabriela Łyszkowska <pd5567@pjwstk.edu.pl>
+Date:   Thu Dec 3 23:01:52 2026 +0100
+
+    Dodano wyniki statis
