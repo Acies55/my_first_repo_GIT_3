@@ -1,0 +1,47 @@
+diff --git a/GIT_8_log.txt b/GIT_8_log.txt
+new file mode 100644
+index 0000000..6c53210
+--- /dev/null
++++ b/GIT_8_log.txt
+@@ -0,0 +1,41 @@
++commit 64c9b025dccb2a5604d8eda97f4b7ba6608ee69f
++Author: Gabriela Łyszkowska <pd5567@pjwstk.edu.pl>
++Date:   Thu Dec 3 23:35:27 2026 +0100
++
++    Zmiana README na test
++
++commit 11d304cd5bec3e3e7850f51859e9373528d0d5ea
++Author: Gabriela Łyszkowska <pd5567@pjwstk.edu.pl>
++Date:   Thu Dec 3 23:30:05 2026 +0100
++
++    Dodano info  test
++
++commit 9292f0f3f15f0c168adcbdd0478330bc43282709
++Author: Gabriela Łyszkowska <pd5567@pjwstk.edu.pl>
++Date:   Thu Dec 3 23:28:48 2026 +0100
++
++    Dodanie historii GIT_6
++
++commit 36b765ffe1a17e3ce5728bf03f510003bfe85e86
++Author: Gabriela Łyszkowska <pd5567@pjwstk.edu.pl>
++Date:   Thu Dec 3 23:23:59 2026 +0100
++
++    Dodano diff
++
++commit 9238c64335f5abe0854d1c020dcec2eb0cdf5a33
++Author: Gabriela Łyszkowska <pd5567@pjwstk.edu.pl>
++Date:   Thu Dec 3 23:09:10 2026 +0100
++
++    Dodano README
++
++commit 26179d39e2db8eed5b9f6aeec00492e942a3db7a
++Author: Gabriela Łyszkowska <pd5567@pjwstk.edu.pl>
++Date:   Thu Dec 3 23:03:16 2026 +0100
++
++    Zakończono GIT_4
++
++commit cfc255f424aa6d0f84b98044e37fd2b91292821c
++Author: Gabriela Łyszkowska <pd5567@pjwstk.edu.pl>
++Date:   Thu Dec 3 23:01:52 2026 +0100
++
++    Dodano wyniki statis
