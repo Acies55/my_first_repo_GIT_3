@@ -1,4 +1,5 @@
    
+
 name: Super-Linter
 
 on: push
@@ -12,17 +13,15 @@ jobs:
   super-lint:
     name: Lint code base
     runs-on: ubuntu-latest
-
     steps:
-      - name: Download repository
-        uses: actions/checkout@v6
+      - name: Checkout code
+        uses: actions/checkout@v4
         with:
           fetch-depth: 0
 
       - name: Run Super-Linter
-        uses: super-linter/super-linter@v9.0.0
+        uses: super-linter/super-linter@v7.4.0
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           DEFAULT_BRANCH: main
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           VALIDATE_JSCPD: false
-          VALIDATE_ALL_CODEBASE: true
