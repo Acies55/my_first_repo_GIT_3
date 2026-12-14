@@ -1,3 +1,18 @@
+   
+name: Super-Linter
+
+on: push
+
+permissions:
+  contents: read
+  packages: read
+  statuses: write
+
+jobs:
+  super-lint:
+    name: Lint code base
+    runs-on: ubuntu-latest
+
     steps:
       - name: Download repository
         uses: actions/checkout@v6
@@ -9,3 +24,5 @@
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           DEFAULT_BRANCH: main
+          VALIDATE_JSCPD: false
+          VALIDATE_ALL_CODEBASE: true
